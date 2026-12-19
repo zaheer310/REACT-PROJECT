@@ -1,37 +1,46 @@
-import Reacr from "react"
+import react from "react"
 import ReactDOM from "react-dom/client"
-import "./App.css";
-const Header = () => {
-    return <div id="Header-Container">
-        <div id="web-logo">
-            <img src="https://ik.imagekit.io/visionx/restaurant-tasty-food-logo-design_460848-10307.jpg_semt=ais_hybrid&w=740&q=80" alt="Web Logo" />
+import "./App.css"
+
+const Header = () =>{
+    return (
+        <div className = "header-container">
+            <div className ="header-logo">
+                <img className ="header-logo-image" src ="https://ik.imagekit.io/acrrubsd0/Untitled%20design.png?updatedAt=1770381393453"/>
+            </div>
+            <div className = "search-bar">
+                <input className ="search-bar input" type ="text" placeholder ="Search for Restaurents,Cuisines..."/>
+            </div>
+            <div className = "nav-items">
+                <ul>
+                    <li>Home</li>
+                    <li>About Us</li>
+                    <li>Contact Us</li>
+                    <li>Cart</li>
+                </ul>
+            </div>
         </div>
+    )
+}
 
-        <div id="Search-Bar">
+const Body = () =>{
+    return <div className ="res-container"></div>
+}
 
+const Footer =() =>{
+    return (
+        <div className ="footer">
+            <h3>© 2026 Restaurnt app. All rights reserved.</h3>
         </div>
-        <div id="Nav-Links"></div>
-    </div>
+    )
 }
 
-const Body = () => {
-    return <div>
-        Body
-    </div>
-}
-
-const Footer = () => {
-    return <div>
-        Footer
-    </div>
-}
-
-const AppLayout = () => {
+const AppLayout = () =>{
     return <>
-        <Header />
-        <Body />
-        <Footer />
+    <Header/>
+    <Body/>
+    <Footer />
     </>
 }
-ReactDOM.createRoot(document.querySelector("#root"))
-    .render(<AppLayout />)
+
+ReactDOM.createRoot(document.querySelector("#root")).render(<AppLayout />)
