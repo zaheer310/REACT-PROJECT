@@ -276,7 +276,7 @@ const Body = () => {
   return (
     <div className="res-container">
       {restaurentArr.map((resObj)=>{
-      return  <RestaurentCard resDetails ={resObj}/>
+      return  <RestaurentCard key ={resObj.id} resDetails ={resObj}/>
       })}
     </div>
   )
