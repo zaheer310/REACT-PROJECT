@@ -10,10 +10,10 @@ const Header = () => {
     </div>
     <div className="nav-items">
       <ul>
-        <li><Link to ="/">Home</Link></li>
-        <li><Link to ="/About">About US</Link></li>
-        <li><Link to ="/Contact">Contact US</Link></li>
-        <li><Link to ="/Cart">Cart</Link></li>
+        <li><Link to ="/restaurent">Home</Link></li>
+        <li><Link to ="/restaurent/About">About US</Link></li>
+        <li><Link to ="/restaurent/Contact">Contact US</Link></li>
+        <li><Link to ="/restaurent/Cart">Cart</Link></li>
       </ul>
     </div>
   </div>)

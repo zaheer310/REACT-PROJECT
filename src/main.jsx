@@ -11,23 +11,23 @@ import { createBrowserRouter, RouterProvider } from "react-router-dom"
 
 const appRouter = createBrowserRouter([
     {
-        path: "/",
+        path: "/restaurent",
         element: <AppLayout />,
         children: [
             {
-                path:"/",
+                path:"/restaurent",
                 element:<Body/>
             },
             {
-                path: "/Contact",
+                path: "/restaurent/Contact",
                 element: <Contact />
             },
             {
-                path: "/About",
+                path: "/restaurent/About",
                 element: <About />
             },
             {
-                path: "/Cart",
+                path: "/restaurent/Cart",
                 element: <Cart />
             }
         ]
