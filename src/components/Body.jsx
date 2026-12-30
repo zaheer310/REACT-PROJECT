@@ -30,8 +30,8 @@ const Body = () => {
                 return true
               else
                 return false
-            }
-          )
+            })
+            console.log(filteredArr)
             setRestaurentArr(filteredArr)
           }}>Filter Top Rated Restaurents</button>
 
