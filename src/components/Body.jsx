@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react"
 import { swiggyBackendAPI } from "../utils/constants"
 import RestaurentCard from "./RestaurentCard"
+import { Link } from "react-router-dom"
 const Body = () => {
   // initialization of state Vaable
   const [restaurantArr, setRestaurentArr] = useState(null)
@@ -37,7 +38,9 @@ const Body = () => {
 
         </div>
         {restaurantArr.map((resObj) => {
-          return <RestaurentCard key={resObj.info.id} resDetails={resObj.info} />
+          return <Link key={resObj.info.id} to={`/menu/${resObj.info.id}`}>
+              <RestaurentCard resDetails={resObj.info} />
+            </Link>
         })}
       </div>
     )
